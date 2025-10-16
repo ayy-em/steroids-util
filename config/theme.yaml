@@ -1,0 +1,71 @@
+# Theme Config
+# All colors are HEX values for consistency
+
+colors:
+  # Text Colors
+  header_text: "#fafafa"        # Main headers and titles
+  primary_text: "#fafafa"      # Primary text content
+  muted_text: "#d4d4d4"        # Secondary/muted text
+  link: "#0078d4"              # Links and interactive elements
+  link_visited: "#005a9e"      # Visited links
+  
+  # Background Colors
+  main_dark: "#2b2b2b"         # Main dark background
+  secondary: "#3c3c3c"         # Secondary panels and containers
+  accent: "#0078d4"            # Accent color for highlights
+  shadow: "#1a1a1a"            # Shadow and depth effects
+  
+  # Console/Code Areas
+  console_bg: "#1e1e1e"        # Console output background
+  console_text: "#ffffff"      # Console text color
+  
+  # Interactive Elements
+  button_bg: "#3c3c3c"         # Button background
+  button_hover: "#4a4a4a"      # Button hover state
+  button_pressed: "#2a2a2a"     # Button pressed state
+  button_border: "#555555"      # Button borders
+  
+  # Drop Zone
+  dropzone_bg: "#3c3c3c"       # Drop zone background
+  dropzone_border: "#666666"   # Drop zone border
+  dropzone_hover: "#4a4a4a"    # Drop zone hover state
+  dropzone_active: "#4a4a4a"    # Drop zone active state
+
+fonts:
+  # Font Families
+  primary_family: "Segoe UI"    # Primary font family
+  monospace_family: "Consolas"  # Monospace for console
+  
+  # Font Sizes
+  header_size: 14               # Header text size
+  primary_size: 10              # Primary text size
+  secondary_size: 8             # Secondary text size
+  console_size: 9               # Console text size
+  
+  # Font Weights
+  header_weight: "bold"        # Header font weight
+  primary_weight: "normal"     # Primary font weight
+  secondary_weight: "normal"   # Secondary font weight
+
+spacing:
+  # Padding and Margins
+  small: 5                     # Small spacing
+  medium: 10                   # Medium spacing
+  large: 15                    # Large spacing
+  
+  # Border Radius
+  small_radius: 3               # Small border radius
+  medium_radius: 8              # Medium border radius
+  large_radius: 10              # Large border radius
+
+layout:
+  # Component Sizes
+  button_height: 160           # Task button height
+  dropzone_height: 150         # Drop zone height
+  console_height: 300          # Console output height
+  
+  # Window Settings
+  min_width: 1000              # Minimum window width
+  min_height: 700              # Minimum window height
+  default_width: 1200          # Default window width
+  default_height: 800          # Default window height

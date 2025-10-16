@@ -1,0 +1,24 @@
+- name: Generate Thumbnails
+  type: script
+  script: tasks/sample_scripts/generate_thumbnails.py
+  accepts: video
+  description: "Extract evenly spaced thumbnails from a video"
+
+- name: Convert to WebP
+  type: script
+  script: tasks/sample_scripts/convert_to_webp.py
+  accepts: image
+  description: "Convert images to WebP format"
+
+- name: Trim Video
+  type: script
+  script: tasks/sample_scripts/trim_video.py
+  accepts: video
+  description: "Trim video to specified time range"
+
+- name: Launch FaceFusion
+  type: command
+  cwd: "D:/Python/facefusion"
+  env: "facefusion"
+  cmd: "conda run -n facefusion python facefusion.py run --open-browser"
+  accepts: none
